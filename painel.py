@@ -32,14 +32,14 @@ def exibir_historico():
     print("============================================")
 
 def rodar_testes():
-    assert isinstance(chamados_db,list)
-    assert isinstance(categorias,list)
+    assert isinstance(chamados_db,dict)
+    assert isinstance(categorias,set)
     assert isinstance(fila_espera,list)
     assert isinstance(historico_acoes,list)
     assert isinstance(stack_undo,list)
-#isinstance pergunta se um valor pertence a um tipo determinado, assert garante que a condicao e verdadeira
 
-    print("Testes realizados com sucesso brother!")
+    print("Testes realizados com sucesso!")
+#isinstance pergunta se um valor pertence a um tipo determinado, assert garante que a condicao e verdadeira
 
 def executar_painel():
     rodar_testes()
